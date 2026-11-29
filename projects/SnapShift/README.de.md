@@ -1,4 +1,4 @@
-# SnapShift 1.0.0 Beta 1
+# SnapShift 1.0.0 Beta 3
 
 **HDR behalten. Einfach teilen.**
 
@@ -12,13 +12,17 @@ SnapShift erstellt automatisch kompatible PNG-/JPG-Teilen-Kopien neuer HEIC-/HEI
 - Praktisch getestet auf Apple Silicon mit macOS 27.3. Intel und ältere unterstützte macOS-Versionen wurden noch nicht separat im Betrieb getestet.
 - Keine FFmpeg-, Homebrew-, Python- oder Cloud-Abhängigkeit zur Nutzung.
 
+**Seit Beta 2:** Deutsch und Englisch sind direkt in der App auswählbar. Die Auswahl wirkt sofort und bleibt gespeichert; ohne gespeicherte Auswahl folgt die App Deutsch bzw. Englisch der Systemsprache. Hauptfenster, About-Menü und Statushinweise sind übersetzt. Das About-Fenster öffnet nur über das App-Menü und wird beim Start nicht wiederhergestellt.
+
+**Neu in Beta 3:** Vorhandene Desktop-Ordneraktionen werden anhand ihres Pfads wiederverwendet; Skripte werden mit dem von System Events erwarteten HFS-Pfad registriert. Wiederholtes Aktivieren erzeugt keine zweite Desktop-Registrierung. Deaktivieren entfernt nur SnapShifts Skript, nicht die gemeinsame Ordneraktion oder ClipShift. Berechtigungshinweise erscheinen nur bei tatsächlicher Automation-Verweigerung.
+
 ## Funktionen
 - Native Ordneraktion reagiert auf neue einzelne HEIC-/HEIF-Dateien direkt auf dem Desktop. Keine dauerhafte Intervallprüfung oder Bildschirmüberwachung. Nur die neu eingetroffene Datei wird begrenzt auf Schreibabschluss geprüft.
 - Lokale Texterkennung mit Apple Vision; Bewertung der Farbvielfalt und gleichförmiger Flächen.
 - PNG bei Text, Oberflächen, flächigen oder unsicheren Inhalten. JPG (Qualität 92 %) bei eindeutig detailreichen Bildern ohne erkannten Text, sofern mindestens 20 % kleiner als die PNG-Kopie. JPG ist abschaltbar.
 - Teilen-Kopie als `Dateiname – Teilen.png` oder `Dateiname – Teilen.jpg` neben dem Original. SDR/sRGB mit 8 Bit pro Kanal über Apple ImageIO; Abmessungen und Ausrichtung bleiben erhalten. Standortmetadaten werden nicht übernommen.
 - HEIC-/HEIF-Original bleibt unverändert. Kein Überschreiben vorhandener Ausgaben. Wiederholte Ereignisse werden anhand lokaler Prüfsummen erkannt; mehrere Bilder werden nacheinander verarbeitet.
-- Keine Änderung von MOV-Dateien oder ClipShift.
+- Keine Änderung von MOV-Dateien oder ClipShifts eigener Funktion; vorhandene Desktop-Ordneraktionen werden gemeinsam genutzt.
 
 Die Formatwahl ist eine konservative Heuristik und keine garantierte Inhaltserkennung. Die Teilen-Kopie ist keine HDR-Archivkopie.
 
@@ -28,7 +32,7 @@ Die Formatwahl ist eine konservative Heuristik und keine garantierte Inhaltserke
 3. Bei Bedarf Automation für System Events und Desktop-Zugriff erlauben. Festplattenvollzugriff und Bildschirmaufnahmezugriff sind nicht erforderlich.
 4. Eine neue HEIC-/HEIF-Aufnahme direkt auf dem Desktop speichern.
 
-Vorhandene Bilder werden nicht gesammelt verarbeitet. Nach der Einrichtung kann die App geschlossen werden. „Deaktivieren“ entfernt ausschließlich SnapShifts eigene Ordneraktion.
+Vorhandene Bilder werden nicht gesammelt verarbeitet. Nach der Einrichtung kann die App geschlossen werden. „Deaktivieren“ entfernt ausschließlich SnapShifts Skript aus der gemeinsamen Desktop-Ordneraktion; andere Skripte bleiben erhalten.
 
 Die Beta ist lokal ad-hoc signiert, nicht Developer-ID-signiert oder Apple-notarisiert. Globale Sicherheitseinstellungen müssen nicht abgeschaltet werden.
 
@@ -40,7 +44,7 @@ Keine Verarbeitung von Videos, Live Photos, animierten HEIF-Sequenzen, RAW oder 
 ## Build und Veröffentlichung
 Das Quellpaket verwendet Xcode/Command Line Tools und macOS-SDK. `./scripts/build.sh` baut beide Architekturen für macOS 14.0. Der DMG-Bau benötigt Python mit ds-store 1.3.1 und mac-alias 2.2.2 ausschließlich als Build-Werkzeuge; siehe Quellpaket.
 
-Datei: `SnapShift-1.0.0-beta.1-Mac.dmg` · Geplanter Tag: `snapshift-v1.0.0-beta.1`.
+Datei: `SnapShift-1.0.0-beta.3-Mac.dmg` · Geplanter Tag: `snapshift-v1.0.0-beta.3`.
 
 [Releases](https://github.com/PwnedG0blin/PwnedG0blin/releases) — die fertige Beta ist dokumentiert; DMG und Quellpaket müssen noch als Release-Assets veröffentlicht werden.
 

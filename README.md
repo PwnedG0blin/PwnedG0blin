@@ -54,16 +54,16 @@ Free macOS utility that converts new MOV screen recordings on the Desktop to MP4
 
 ### [SnapShift — Keep HDR. Share with ease.](projects/SnapShift)
 
-**Developed by PwnedG0blin.** Kostenlose, lokale macOS-App für automatische PNG-/JPG-Teilen-Kopien neuer HEIC-/HEIF-Aufnahmen auf dem Schreibtisch. HDR-Originale bleiben unverändert; die Kopien sind SDR/sRGB. Keine Cloud, Telemetrie, regelmäßige Hintergrundabfrage oder FFmpeg-Abhängigkeit. **macOS 14+ · Universal (Apple Silicon & Intel) · 1.0.0 Beta 1.** Apple Silicon unter macOS 27.3 getestet; Intel/ältere Systeme noch nicht separat praktisch getestet. [Deutsch](projects/SnapShift/README.de.md) · [English](projects/SnapShift/README.en.md) · [Release Notes](projects/SnapShift/RELEASE-NOTES.md).
+**Developed by PwnedG0blin.** Kostenlose, lokale macOS-App für automatische PNG-/JPG-Teilen-Kopien neuer HEIC-/HEIF-Aufnahmen auf dem Schreibtisch. HDR-Originale bleiben unverändert; die Kopien sind SDR/sRGB. Keine Cloud, Telemetrie, regelmäßige Hintergrundabfrage oder FFmpeg-Abhängigkeit. **macOS 14+ · Universal (Apple Silicon & Intel) · 1.0.0 Beta 3.** Neu: gemeinsame Desktop-Ordneraktion ohne doppelte Registrierung; Deutsch/Englisch direkt in der App auswählbar. Apple Silicon unter macOS 27.3 getestet; Intel/ältere Systeme noch nicht separat praktisch getestet. [Deutsch](projects/SnapShift/README.de.md) · [English](projects/SnapShift/README.en.md) · [Release Notes](projects/SnapShift/RELEASE-NOTES.md).
 
-Free local macOS utility that automatically creates PNG/JPG sharing copies of new HEIC/HEIF Desktop images while preserving the original HDR files. Native Folder Actions, conservative format selection, optional JPG, no polling or telemetry. MIT; ad-hoc signed, not notarized. Beta build completed; release assets pending upload.
+Free local macOS utility that automatically creates PNG/JPG sharing copies of new HEIC/HEIF Desktop images while preserving the original HDR files. Native Folder Actions, conservative format selection, optional JPG, no polling or telemetry. MIT; ad-hoc signed, not notarized. Beta 3 reuses existing Desktop Folder Actions without duplicate registrations and preserves ClipShift. German/English language selection is available in the app. Beta build completed; release assets pending upload.
 
 ## Testversionen / Downloads
 
 - **[Stratovo: Einrichtung und Mac-Test-Builds](https://github.com/PwnedG0blin/Stratovo#install-or-build)** — Android-Emulator, Windows-ARM64- und Ubuntu-ARM-VMs; Voraussetzungen und Grenzen stehen direkt beim Projekt.
 - **[Mirravel 1.0.0 Release](https://github.com/PwnedG0blin/PwnedG0blin/releases/tag/mirravel-v1.0.0)** — Mac-App, Quellen und Prüfsummen. Wiederanwendung nach macOS-Updates; erfolgreiche Verbindung mit iOS und macOS 27.2 RC bestätigt.
 - **[ClipShift: Liquid Glass DMG (Beta)](https://github.com/PwnedG0blin/PwnedG0blin/releases/tag/clipshift-v0.2.0-beta.2)** — MOV → MP4, zweisprachiges Installationsprogramm, Anleitung und Prüfsumme; nicht notarisiert.
-- **[SnapShift 1.0.0 Beta 1](projects/SnapShift/RELEASE-NOTES.md)** — HEIC/HEIF → PNG/JPG, HDR-Original bleibt erhalten; DMG- und Quellpaket-Upload noch offen. / Release assets pending upload.
+- **[SnapShift 1.0.0 Beta 3](projects/SnapShift/RELEASE-NOTES.md)** — HEIC/HEIF → PNG/JPG, HDR-Original bleibt erhalten; DMG- und Quellpaket-Upload noch offen. / Release assets pending upload.
 - Scenalto und Naturdetektive befinden sich in Entwicklung; auf diesen Projektseiten wird kein bereits veröffentlichter App-Store-Download behauptet.
 
 Funktionsumfang und Verfügbarkeit richten sich nach dem jeweiligen Entwicklungsstand. Tests, Lizenzhinweise und bekannte Einschränkungen stehen direkt beim Projekt.
