@@ -1,5 +1,7 @@
 # SnapShift 1.0.0 Beta 3
 
+**Public Beta – project page published; downloads pending**
+
 **Keep HDR. Share with ease.**
 
 [Deutsch](README.de.md) · [Release notes](RELEASE-NOTES.md) · [All projects](../../README.md)

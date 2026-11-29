@@ -1,6 +1,6 @@
 # SnapShift — HDR behalten. Einfach teilen. / Keep HDR. Share with ease.
 
-**1.0.0 Beta 3 · macOS 14+ · Universal · MIT**
+**1.0.0 Beta 3 · Public Beta · macOS 14+ · Universal · MIT**
 
 [Deutsch – vollständige Anleitung](README.de.md) · [English – full documentation](README.en.md) · [Release Notes](RELEASE-NOTES.md) · [Changelog](CHANGELOG.md)
 
@@ -18,6 +18,6 @@ SnapShift creates local PNG/JPG sharing copies of newly arrived HEIC/HEIF Deskto
 
 **Since Beta 2:** German and English can be selected directly in the app. The selection applies immediately and persists; without a saved selection, the app follows the system language for German or English. The main window, About menu and status messages are translated. The About window opens only from the app menu and is not restored at launch.
 
-Die Projektbeschreibung ist öffentlich. Release-Dateien noch nicht hochgeladen. / Project documentation is public; release assets pending upload.
+**Public Beta – Released (project documentation).** Die Projektseite ist veröffentlicht; DMG und Quellpaket stehen noch nicht zum Download bereit. / Project page published; DMG and source archive downloads are pending.
 
 Developed by [PwnedG0blin](https://github.com/PwnedG0blin)
