@@ -52,11 +52,18 @@ Free nature learning and hidden object game for kids about wildlife, habitats an
 
 Free macOS utility that converts new MOV screen recordings on the Desktop to MP4 using native Folder Actions instead of polling. Bilingual installer, English/German guides and optional source deletion after successful conversion. FFmpeg required; Liquid Glass DMG public beta; ad-hoc signed, not notarized, and not yet verified on a clean Mac.
 
+### [SnapShift — Keep HDR. Share with ease.](projects/SnapShift)
+
+**Developed by PwnedG0blin.** Kostenlose, lokale macOS-App für automatische PNG-/JPG-Teilen-Kopien neuer HEIC-/HEIF-Aufnahmen auf dem Schreibtisch. HDR-Originale bleiben unverändert; die Kopien sind SDR/sRGB. Keine Cloud, Telemetrie, regelmäßige Hintergrundabfrage oder FFmpeg-Abhängigkeit. **macOS 14+ · Universal (Apple Silicon & Intel) · 1.0.0 Beta 1.** Apple Silicon unter macOS 27.3 getestet; Intel/ältere Systeme noch nicht separat praktisch getestet. [Deutsch](projects/SnapShift/README.de.md) · [English](projects/SnapShift/README.en.md) · [Release Notes](projects/SnapShift/RELEASE-NOTES.md).
+
+Free local macOS utility that automatically creates PNG/JPG sharing copies of new HEIC/HEIF Desktop images while preserving the original HDR files. Native Folder Actions, conservative format selection, optional JPG, no polling or telemetry. MIT; ad-hoc signed, not notarized. Beta build completed; release assets pending upload.
+
 ## Testversionen / Downloads
 
 - **[Stratovo: Einrichtung und Mac-Test-Builds](https://github.com/PwnedG0blin/Stratovo#install-or-build)** — Android-Emulator, Windows-ARM64- und Ubuntu-ARM-VMs; Voraussetzungen und Grenzen stehen direkt beim Projekt.
 - **[Mirravel 1.0.0 Release](https://github.com/PwnedG0blin/PwnedG0blin/releases/tag/mirravel-v1.0.0)** — Mac-App, Quellen und Prüfsummen. Wiederanwendung nach macOS-Updates; erfolgreiche Verbindung mit iOS und macOS 27.2 RC bestätigt.
 - **[ClipShift: Liquid Glass DMG (Beta)](https://github.com/PwnedG0blin/PwnedG0blin/releases/tag/clipshift-v0.2.0-beta.2)** — MOV → MP4, zweisprachiges Installationsprogramm, Anleitung und Prüfsumme; nicht notarisiert.
+- **[SnapShift 1.0.0 Beta 1](projects/SnapShift/RELEASE-NOTES.md)** — HEIC/HEIF → PNG/JPG, HDR-Original bleibt erhalten; DMG- und Quellpaket-Upload noch offen. / Release assets pending upload.
 - Scenalto und Naturdetektive befinden sich in Entwicklung; auf diesen Projektseiten wird kein bereits veröffentlichter App-Store-Download behauptet.
 
 Funktionsumfang und Verfügbarkeit richten sich nach dem jeweiligen Entwicklungsstand. Tests, Lizenzhinweise und bekannte Einschränkungen stehen direkt beim Projekt.
@@ -69,9 +76,9 @@ Fehlerberichte, konkrete Verbesserungsvorschläge und Beiträge zu öffentlichen
 
 [**X · @PwnedG0blin**](https://x.com/PwnedG0blin) · [**GitHub Sponsors · Entwicklungsarbeit unterstützen**](https://github.com/sponsors/PwnedG0blin) · [**Patreon · Entwicklungsarbeit unterstützen**](https://www.patreon.com/cw/PwnedG0blinApp) · [**GoFundMe · Naturdetektive**](https://www.gofundme.com/u/360e08e6-c72f-4696-b609-a74f4ef3295d)
 
-Auf X teile ich Neuigkeiten und Einblicke. GitHub Sponsors und Patreon unterstützen meine gesamte Entwicklungsarbeit an Stratovo, Scenalto, Mirravel, ClipShift und Wimmelwelt: Naturdetektive. GitHub Sponsors bietet monatliche Unterstützung ab $2 und eine einmalige Unterstützung für $10. Die GoFundMe-Kampagne gilt der kostenlosen Umwelt-Lern-App für Kinder.
+Auf X teile ich Neuigkeiten und Einblicke. GitHub Sponsors und Patreon unterstützen meine gesamte Entwicklungsarbeit an Stratovo, Scenalto, Mirravel, ClipShift, SnapShift und Wimmelwelt: Naturdetektive. GitHub Sponsors bietet monatliche Unterstützung ab $2 und eine einmalige Unterstützung für $10. Die GoFundMe-Kampagne gilt der kostenlosen Umwelt-Lern-App für Kinder.
 
-GitHub Sponsors and Patreon support development across Stratovo, Scenalto, Mirravel, ClipShift and Wimmelwelt: Naturdetektive. The GoFundMe campaign is dedicated to the free nature learning game for children.
+GitHub Sponsors and Patreon support development across Stratovo, Scenalto, Mirravel, ClipShift, SnapShift and Wimmelwelt: Naturdetektive. The GoFundMe campaign is dedicated to the free nature learning game for children.
 
 ---
 
