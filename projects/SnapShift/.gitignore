@@ -1,0 +1,4 @@
+.build/
+.packaging/
+dist/
+.DS_Store
